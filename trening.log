@@ -1,0 +1,118 @@
+Karty DirectML: 0: AMD Radeon(TM) Graphics, 1: AMD Radeon RX 6800 XT
+Urządzenie: DirectML AMD Radeon RX 6800 XT
+Wczytywanie danych...
+Okna: 26484  osoby trening/walidacja/test: 25/5/6
+Osoby testowe: [6, 10, 13, 20, 28, 33]
+Okna trening/walidacja/test: 17347/4143/4994
+
+
+=== CNN ===
+[cnn] epoka  1/30  loss 0.5841  val macro-F1 0.724 *
+[cnn] epoka  2/30  loss 0.2770  val macro-F1 0.807 *
+[cnn] epoka  3/30  loss 0.1757  val macro-F1 0.826 *
+[cnn] epoka  4/30  loss 0.1383  val macro-F1 0.807
+[cnn] epoka  5/30  loss 0.0892  val macro-F1 0.808
+[cnn] epoka  6/30  loss 0.0773  val macro-F1 0.858 *
+[cnn] epoka  7/30  loss 0.0582  val macro-F1 0.823
+[cnn] epoka  8/30  loss 0.0670  val macro-F1 0.851
+[cnn] epoka  9/30  loss 0.0710  val macro-F1 0.821
+[cnn] epoka 10/30  loss 0.0513  val macro-F1 0.854
+[cnn] epoka 11/30  loss 0.1102  val macro-F1 0.867 *
+[cnn] epoka 12/30  loss 0.0424  val macro-F1 0.818
+[cnn] epoka 13/30  loss 0.0444  val macro-F1 0.866
+[cnn] epoka 14/30  loss 0.0297  val macro-F1 0.862
+[cnn] epoka 15/30  loss 0.0320  val macro-F1 0.868 *
+[cnn] epoka 16/30  loss 0.0616  val macro-F1 0.867
+[cnn] epoka 17/30  loss 0.0416  val macro-F1 0.866
+[cnn] epoka 18/30  loss 0.0271  val macro-F1 0.873 *
+[cnn] epoka 19/30  loss 0.0241  val macro-F1 0.859
+[cnn] epoka 20/30  loss 0.0205  val macro-F1 0.868
+[cnn] epoka 21/30  loss 0.0311  val macro-F1 0.868
+[cnn] epoka 22/30  loss 0.0201  val macro-F1 0.850
+[cnn] epoka 23/30  loss 0.0233  val macro-F1 0.827
+[cnn] epoka 24/30  loss 0.0385  val macro-F1 0.855
+[cnn] epoka 25/30  loss 0.0379  val macro-F1 0.859
+[cnn] epoka 26/30  loss 0.0667  val macro-F1 0.869
+[cnn] epoka 27/30  loss 0.0267  val macro-F1 0.871
+[cnn] epoka 28/30  loss 0.0193  val macro-F1 0.828
+[cnn] epoka 29/30  loss 0.0185  val macro-F1 0.875 *
+[cnn] epoka 30/30  loss 0.0131  val macro-F1 0.852
+
+[cnn] TEST (najlepsza epoka, val macro-F1 0.875)
+              precision    recall  f1-score   support
+
+     Walking      0.997     0.984     0.991      1994
+     Jogging      0.997     0.993     0.995      1185
+    Upstairs      0.845     0.819     0.832       474
+  Downstairs      0.831     0.919     0.873       504
+     Sitting      1.000     0.968     0.984       538
+    Standing      0.971     1.000     0.985       299
+
+    accuracy                          0.963      4994
+   macro avg      0.940     0.947     0.943      4994
+weighted avg      0.965     0.963     0.964      4994
+
+Macierz pomyłek (wiersze = prawda, kolumny = predykcja):
+[[1963    3   20    8    0    0]
+ [   3 1177    2    3    0    0]
+ [   2    0  388   82    0    2]
+ [   1    0   40  463    0    0]
+ [   0    0    9    1  521    7]
+ [   0    0    0    0    0  299]]
+Zapisano C:\Users\kamil\Desktop\UM\models\cnn.pt
+
+=== LSTM ===
+DirectML nie obsługuje treningu LSTM, ten model liczy się na CPU
+[lstm] epoka  1/30  loss 1.3925  val macro-F1 0.418 *
+[lstm] epoka  2/30  loss 0.9914  val macro-F1 0.600 *
+[lstm] epoka  3/30  loss 0.7404  val macro-F1 0.595
+[lstm] epoka  4/30  loss 0.6505  val macro-F1 0.590
+[lstm] epoka  5/30  loss 0.5904  val macro-F1 0.618 *
+[lstm] epoka  6/30  loss 0.5613  val macro-F1 0.638 *
+[lstm] epoka  7/30  loss 0.5164  val macro-F1 0.686 *
+[lstm] epoka  8/30  loss 0.4169  val macro-F1 0.687 *
+[lstm] epoka  9/30  loss 0.3409  val macro-F1 0.746 *
+[lstm] epoka 10/30  loss 0.2762  val macro-F1 0.762 *
+[lstm] epoka 11/30  loss 0.2524  val macro-F1 0.807 *
+[lstm] epoka 12/30  loss 0.1989  val macro-F1 0.825 *
+[lstm] epoka 13/30  loss 0.1786  val macro-F1 0.846 *
+[lstm] epoka 14/30  loss 0.1406  val macro-F1 0.815
+[lstm] epoka 15/30  loss 0.1654  val macro-F1 0.840
+[lstm] epoka 16/30  loss 0.1757  val macro-F1 0.848 *
+[lstm] epoka 17/30  loss 0.1238  val macro-F1 0.842
+[lstm] epoka 18/30  loss 0.1139  val macro-F1 0.875 *
+[lstm] epoka 19/30  loss 0.0911  val macro-F1 0.870
+[lstm] epoka 20/30  loss 0.0879  val macro-F1 0.877 *
+[lstm] epoka 21/30  loss 0.0866  val macro-F1 0.887 *
+[lstm] epoka 22/30  loss 0.0722  val macro-F1 0.842
+[lstm] epoka 23/30  loss 0.0624  val macro-F1 0.861
+[lstm] epoka 24/30  loss 0.0630  val macro-F1 0.876
+[lstm] epoka 25/30  loss 0.0596  val macro-F1 0.866
+[lstm] epoka 26/30  loss 0.0563  val macro-F1 0.864
+[lstm] epoka 27/30  loss 0.0389  val macro-F1 0.869
+[lstm] epoka 28/30  loss 0.0372  val macro-F1 0.847
+[lstm] epoka 29/30  loss 0.0361  val macro-F1 0.878
+[lstm] epoka 30/30  loss 0.0619  val macro-F1 0.872
+
+[lstm] TEST (najlepsza epoka, val macro-F1 0.887)
+              precision    recall  f1-score   support
+
+     Walking      0.996     0.962     0.979      1994
+     Jogging      0.995     0.933     0.963      1185
+    Upstairs      0.797     0.835     0.816       474
+  Downstairs      0.731     0.913     0.812       504
+     Sitting      1.000     0.967     0.983       538
+    Standing      0.965     1.000     0.982       299
+
+    accuracy                          0.941      4994
+   macro avg      0.914     0.935     0.922      4994
+weighted avg      0.949     0.941     0.943      4994
+
+Macierz pomyłek (wiersze = prawda, kolumny = predykcja):
+[[1918    6   42   28    0    0]
+ [   4 1106   12   63    0    0]
+ [   1    0  396   75    0    2]
+ [   1    0   43  460    0    0]
+ [   2    0    4    3  520    9]
+ [   0    0    0    0    0  299]]
+Zapisano C:\Users\kamil\Desktop\UM\models\lstm.pt
